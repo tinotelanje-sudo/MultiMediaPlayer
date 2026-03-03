@@ -1,0 +1,5 @@
+{
+  "name": "VibeStream Media Player",
+  "description": "A modern, high-performance web media player with support for video and audio playback, playlists, and a sleek interface.",
+  "requestFramePermissions": ["camera", "microphone", "display-capture"]
+}
